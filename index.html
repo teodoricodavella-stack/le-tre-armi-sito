@@ -155,6 +155,16 @@
       .gallery-side{grid-template-columns:1fr}
     }
   </style>
+  <style id="foto-proposta-dicembre">
+  .hero:after{display:none}
+  .hero{isolation:isolate}
+  .hero-cover-draft{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 68%;filter:brightness(1.05) contrast(1.035);z-index:0}
+  .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,18,35,.89) 0%,rgba(4,18,35,.66) 43%,rgba(4,18,35,.14) 100%),linear-gradient(0deg,rgba(4,18,35,.33),transparent 50%);z-index:1}
+  .gallery .photo-draft,.projects .photo-draft{overflow:hidden;}
+  .gallery .photo-draft:before,.projects .photo-draft:before{display:none}
+  .photo-draft img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.045) contrast(1.04)}
+  @media(max-width:640px){.hero-cover-draft{object-position:74% center}.hero:before{background:linear-gradient(0deg,rgba(4,18,35,.93) 0%,rgba(4,18,35,.66) 53%,rgba(4,18,35,.12) 100%)}}
+  </style>
 </head>
 <body>
   <header>
@@ -172,7 +182,7 @@
   </header>
 
   <main id="top">
-    <section class="hero">
+    <section class="hero"><img class="hero-cover-draft" src="proposta-hero.webp" alt="" fetchpriority="high">
       <div class="wrap hero-inner">
         <span class="eyebrow">Le Tre Armi · Trani</span>
         <h1>Scopri la scherma.<br><span>Trova il tuo percorso.</span></h1>
@@ -187,8 +197,8 @@
         <div class="section-head"><div><span class="eyebrow">Percorsi</span><h2>I nostri corsi</h2><div class="gold-line"></div></div><p>Il percorso cresce insieme all’atleta: gioco e coordinazione nei primi anni, poi tecnica, preparazione fisica e possibilità di vivere anche l’esperienza agonistica.</p></div>
         <div class="course-grid">
           <article class="card"><img class="course-cover" src="le-tre-armi-corso-minions-copertina.webp" alt="" loading="lazy" /><div class="card-body"><h3>Minions</h3><div class="meta">4–8 anni</div><p>Gioco-scherma, movimento e coordinazione per costruire le basi motorie e conoscere il proprio corpo.</p></div></article>
-          <article class="card"><div class="photo"></div><div class="card-body"><h3>Under 14</h3><div class="meta">Dai 9 ai 14 anni</div><p>Lavoro tecnico, lezioni individuali e preparazione fisica adeguata all’età, con la possibilità di iniziare il percorso agonistico.</p></div></article>
-          <article class="card"><div class="photo"></div><div class="card-body"><h3>Over 14</h3><div class="meta">Cadetti · Giovani · Assoluti · Master</div><p>Tecnica, preparazione atletica e lavoro compensativo in un percorso completo, con gare facoltative.</p></div></article>
+          <article class="card"><img class="course-cover" src="proposta-under14.webp" width="1200" height="720" style="object-position:50% 27%" alt="Esercizi di coordinazione sulla pedana durante l’allenamento Under 14" loading="lazy"><div class="card-body"><h3>Under 14</h3><div class="meta">Dai 9 ai 14 anni</div><p>Lavoro tecnico, lezioni individuali e preparazione fisica adeguata all’età, con la possibilità di iniziare il percorso agonistico.</p></div></article>
+          <article class="card"><img class="course-cover" src="proposta-over14.webp" width="1200" height="720" style="object-position:50% 70%" alt="Assalti di scherma in palestra durante l’allenamento Over 14" loading="lazy"><div class="card-body"><h3>Over 14</h3><div class="meta">Cadetti · Giovani · Assoluti · Master</div><p>Tecnica, preparazione atletica e lavoro compensativo in un percorso completo, con gare facoltative.</p></div></article>
         </div>
       </div>
     </section>
@@ -213,14 +223,14 @@
     <section class="section life">
       <div class="wrap life-grid">
         <div><span class="eyebrow">Vita in palestra</span><h2>Un gruppo in cui crescere</h2><p>Allenamento, trasferte, gare e quotidianità. Ogni atleta segue il proprio percorso, ma nessuno lo affronta da solo.</p><p>Che l’obiettivo sia vivere la scherma come passione o affrontarla a livello agonistico, il gruppo resta parte integrante della crescita.</p></div>
-        <div class="gallery"><div class="photo"></div><div class="gallery-side"><div class="photo"></div><div class="photo"></div></div></div>
+        <div class="gallery"><div class="photo photo-draft"><img src="proposta-gambe-scherma.webp" alt="Atleti in guardia durante un esercizio di gambe scherma in pedana" loading="lazy" style="object-position:50% 55%"></div><div class="gallery-side"><div class="photo photo-draft"><img src="proposta-assalto.webp" alt="Una schermitrice in movimento sulla pedana" loading="lazy" style="object-position:50% 54%"></div><div class="photo photo-draft"><img src="proposta-preparazione.webp" alt="Preparazione atletica di gruppo in palestra" loading="lazy" style="object-position:50% 56%"></div></div></div>
       </div>
     </section>
 
     <section class="section projects" id="progetti">
       <div class="wrap projects-grid">
         <div><span class="eyebrow">Territorio</span><h2>Scuola, territorio e inclusione</h2><div class="gold-line"></div><p>Portare la scherma fuori dalla palestra è parte del nostro progetto. Collaboriamo con scuole e realtà del territorio per avvicinare bambini e ragazzi alla disciplina attraverso attività accessibili, coinvolgenti e formative.</p><p>Crediamo in una scherma capace di offrire a ciascuno la possibilità di trovare il proprio spazio.</p></div>
-        <div class="portrait" style="aspect-ratio:16/10"></div>
+        <div class="portrait photo-draft" style="aspect-ratio:4/3"><img style="filter:none" src="proposta-scuola-collage.webp" alt="Collage delle foto di gruppo delle attività di scherma a scuola" loading="lazy"></div>
       </div>
     </section>
 
