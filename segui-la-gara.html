@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#063b54"><title>Segui la gara | Trofeo Adriatico</title>
+<link rel="icon" href="logo_le_tre_armi_scontornato.png">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#13374a;background:linear-gradient(145deg,#daf0ff,#f7fbff 65%);font:16px/1.5 system-ui,sans-serif;min-height:100vh}header{background:#063b54;padding:1rem;color:#fff}header a{color:inherit;text-decoration:none}.wrap,main{max-width:65rem;margin:auto}main{padding:1.3rem 1rem 2rem}h1{line-height:1.08;font-size:clamp(2rem,6vw,3.3rem);margin:.35rem 0}p{margin:.45rem 0}a:focus-visible,button:focus-visible{outline:3px solid #d48910;outline-offset:3px}.layout{margin-top:1.15rem;display:grid;grid-template-columns:14rem minmax(0,1fr);gap:1rem}.phases,.card{border:1px solid #b9d9ed;border-radius:.75rem;background:#fff;padding:.7rem}.phases{align-self:start;display:grid;gap:.3rem}.cats{display:flex;flex-wrap:wrap;gap:.5rem}.cats button,.phases button{border:1px solid #a9c7de;border-radius:.45rem;min-height:44px;background:white;color:#134a70;padding:.45rem .7rem;font:inherit;font-weight:650;cursor:pointer}.phases button{text-align:left}button[aria-pressed=true]{background:#134a70;color:white}h2{font-size:1.3rem;margin:.75rem 0 .4rem}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{border:1px solid #d5e6f5;padding:.4rem;text-align:center}th{background:#e5f3ff}th:first-child{text-align:left}td.diag{background:#cbdff3;border-color:#acc8e4}.bracket{display:flex;gap:1rem;overflow-x:auto}.round{min-width:12rem;flex:1}.match{border:1px solid #b9d9ed;border-radius:.4rem;margin:.5rem 0;padding:.4rem}.match div{display:flex;justify-content:space-between;gap:.4rem}.gold{background:#ffe5a0;border:1px solid #c6912f;text-align:center;font-weight:750;border-radius:.4rem;padding:.4rem}.muted{color:#3c5a6e}.caps{font-size:.82rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:640px){.layout{grid-template-columns:minmax(0,1fr)}.phases{grid-template-columns:repeat(2,minmax(0,1fr))}.phases button{text-align:center;font-size:.88rem}}
+</style></head>
+<body><header><div class="wrap"><a href="./#eventi">← Le Tre Armi Fencing Academy</a></div></header>
+<main><p class="caps">Trofeo Adriatico · Seconda tappa</p><h1>Segui la gara</h1><p>Domenica 31 gennaio 2027 · Trani</p>
+<div class="layout"><nav class="phases" aria-label="Fasi della gara"></nav><section><div class="cats" aria-label="Categorie"></div><h2 id="heading">Preiscritti</h2><div id="view"><div class="card"><p>I risultati non sono ancora pubblicati.</p></div></div><p id="state" class="muted" role="status"></p><noscript>Attiva JavaScript per consultare le diverse fasi della gara.</noscript></section></div></main>
+<script>
+'use strict';
+const categories={M:'Spada maschile',F:'Spada femminile'};
+const phases={entries:'Preiscritti',pools:'Gironi',poolRanking:'Classifica dopo i gironi',bracket:'Eliminazioni dirette',finalRanking:'Classifica finale'};
+const waiting={entries:'L’elenco dei preiscritti non è ancora pubblicato.',pools:'I gironi non sono ancora pubblicati.',poolRanking:'La classifica dei gironi non è ancora pubblicata.',bracket:'Il tabellone non è ancora pubblicato.',finalRanking:'La classifica finale non è ancora pubblicata.'};
+const qs=s=>document.querySelector(s), arr=x=>Array.isArray(x)?x:[];
+const val=x=>typeof x==='string'||typeof x==='number'?String(x):'';
+function add(host,tag,v,cls){const n=document.createElement(tag);if(v!==undefined)n.textContent=val(v);if(cls)n.className=cls;host.append(n);return n;}
+let category='M',phase='entries',published={},lastError=false;
+for(const [id,title] of Object.entries(categories)){const b=add(qs('.cats'),'button',title);b.dataset.category=id;b.type='button';b.onclick=()=>{category=id;render();};}
+for(const [id,title] of Object.entries(phases)){const b=add(qs('.phases'),'button',title);b.dataset.phase=id;b.type='button';b.onclick=()=>{phase=id;render();};}
+function table(host,labels,records){
+ const t=add(add(host,'div',undefined,'table-wrap'),'table');
+ const hr=add(add(t,'thead'),'tr');for(const heading of labels)add(hr,'th',heading).scope='col';
+ const body=add(t,'tbody');for(const row of records){const tr=add(body,'tr');arr(row).slice(0,labels.length).forEach((value,i)=>{const diag=value===null;const c=add(tr,i===0?'th':'td',val(value),diag?'diag':undefined);if(i===0)c.scope='row';if(diag)c.setAttribute('aria-label','Non applicabile');});}
+}
+function render(){
+ for(const b of qs('.cats').children)b.setAttribute('aria-pressed',String(b.dataset.category===category));
+ for(const b of qs('.phases').children)b.setAttribute('aria-pressed',String(b.dataset.phase===phase));
+ qs('#heading').textContent=phases[phase];
+ const view=qs('#view');view.replaceChildren();
+ const data=published[category], items=arr(data?.[phase]);
+ const card=add(view,'article',undefined,'card');
+ if(!items.length){add(card,'p',waiting[phase]);}
+ else if(phase==='entries')table(card,['Atleta','Società','Appello'],items);
+ else if(phase==='poolRanking')table(card,['Pos.','Atleta','V/A','Diff.','Date'],items);
+ else if(phase==='finalRanking')table(card,['Pos.','Atleta','Società'],items);
+ else if(phase==='pools')for(const p of items){if(!p)continue;add(card,'h3',p.title);table(card,arr(p.columns),arr(p.rows));}
+ else if(phase==='bracket'){
+  const board=add(card,'div',undefined,'bracket');
+  for(const round of items){if(!round)continue;const col=add(board,'div',undefined,'round');add(col,'h3',round.title);for(const match of arr(round.matches)){const box=add(col,'div',undefined,'match');for(const athlete of arr(match).slice(0,2)){if(!athlete)continue;const row=add(box,'div');add(row,'span',athlete.name||'Da definire');add(row,'b',athlete.result);}}}
+  if(val(data?.winner))add(card,'p',data.winner,'gold');
+ }
+ qs('#state').textContent=lastError?'Aggiornamento non disponibile al momento.':val(data?.updatedLabel);
+}
+async function refresh(){try{
+ const res=await fetch('./trofeo-adriatico-risultati.json',{cache:'no-store'});
+ if(res.status===404){published={};lastError=false;}
+ else{if(!res.ok)throw Error();const d=await res.json();if(!d||d.version!==1||typeof d.categories!=='object'||!d.categories)throw Error();published={M:d.categories.M,F:d.categories.F};lastError=false;}
+ }catch{lastError=true;}render();}
+render();refresh();setInterval(()=>{if(!document.hidden)refresh();},20000);
+</script></body></html>
