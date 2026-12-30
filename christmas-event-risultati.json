@@ -351,114 +351,486 @@
         [
           "Baldassarre Federico",
           "Le Tre Armi Fencing Academy",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Basile Anastasia",
           "Club Scherma Lecce",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Basile Gioele",
           "Club Scherma Lecce",
-          "Da confermare"
+          "Presente"
+        ],
+        [
+          "Brutti Sebastiano",
+          "Accademia Italo-Cubana",
+          "Presente"
         ],
         [
           "Cacciatore Libero",
           "Club Scherma Lecce",
-          "Da confermare"
+          "Presente"
         ],
         [
           "D'Addario Samuel",
           "Club Scherma Taranto",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Decollanz Gabriele",
           "Club Scherma Bari",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Gadaleta Anna",
           "Club Scherma Bari",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Giannuzzo Alessandro",
           "Club Scherma Taranto",
-          "Da confermare"
+          "Presente"
+        ],
+        [
+          "Gramegna Gadiel",
+          "Accademia Italo-Cubana",
+          "Presente"
         ],
         [
           "Innamorato Nicola Oronzo",
           "Virtus Scherma Salento",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Kvevlander Mirai",
           "Umeå FK",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Lupelli Flavio",
           "Le Tre Armi Fencing Academy",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Lupelli Simone Gaetano",
           "Le Tre Armi Fencing Academy",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Morello Gabriele",
           "Virtus Scherma Salento",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Raethel Werner",
           "FC Greifswald",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Rapanà Arturo Vito",
           "Virtus Scherma Salento",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Rapanà Pietro Mario",
           "Virtus Scherma Salento",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Ricci Lucrezia",
           "Club Scherma Lecce",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Soldano Carlo Giuseppe",
           "Le Tre Armi Fencing Academy",
-          "Da confermare"
+          "Presente"
+        ],
+        [
+          "Valenti Tommaso",
+          "Accademia Italo-Cubana",
+          "Presente"
         ],
         [
           "Zanardi Lorenzo",
           "Pentamodena",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Zonno Lorenzo",
           "Club Scherma Taranto",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Zonno Michele",
           "Club Scherma Taranto",
-          "Da confermare"
+          "Presente"
         ]
       ],
-      "pools": [],
+      "pools": [
+        {
+          "title": "Girone 1",
+          "columns": [
+            "Atleta",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "V/A",
+            "Diff.",
+            "Date"
+          ],
+          "rows": [
+            [
+              "Zonno Michele",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Innamorato Nicola Oronzo",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Basile Anastasia",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Cacciatore Libero",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Basile Gioele",
+              "",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Lupelli Simone Gaetano",
+              "",
+              "",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "title": "Girone 2",
+          "columns": [
+            "Atleta",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "V/A",
+            "Diff.",
+            "Date"
+          ],
+          "rows": [
+            [
+              "Kvevlander Mirai",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Morello Gabriele",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Zanardi Lorenzo",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Raethel Werner",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Rapanà Pietro Mario",
+              "",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Ricci Lucrezia",
+              "",
+              "",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "title": "Girone 3",
+          "columns": [
+            "Atleta",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "V/A",
+            "Diff.",
+            "Date"
+          ],
+          "rows": [
+            [
+              "Valenti Tommaso",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Decollanz Gabriele",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Zonno Lorenzo",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Gramegna Gadiel",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "D'Addario Samuel",
+              "",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Soldano Carlo Giuseppe",
+              "",
+              "",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "title": "Girone 4",
+          "columns": [
+            "Atleta",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "V/A",
+            "Diff.",
+            "Date"
+          ],
+          "rows": [
+            [
+              "Giannuzzo Alessandro",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Lupelli Flavio",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Gadaleta Anna",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Brutti Sebastiano",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Baldassarre Federico",
+              "",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Rapanà Arturo Vito",
+              "",
+              "",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
       "poolRanking": [],
       "bracket": [],
       "finalRanking": [],
-      "updatedLabel": "Preiscritti · appello da confermare · aggiornato 28/12/2026"
+      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 10:55"
     }
   }
 }
