@@ -396,7 +396,7 @@
         [
           "Gramegna Gadiel",
           "Accademia Italo-Cubana",
-          "Presente"
+          "Assente"
         ],
         [
           "Innamorato Nicola Oronzo",
@@ -451,7 +451,7 @@
         [
           "Valenti Tommaso",
           "Accademia Italo-Cubana",
-          "Presente"
+          "Assente"
         ],
         [
           "Zanardi Lorenzo",
@@ -1324,18 +1324,135 @@
             [
               {
                 "name": "Rapanà Pietro Mario",
-                "result": ""
+                "result": "V15"
               },
               {
                 "name": "Giannuzzo Alessandro",
-                "result": ""
+                "result": "D9"
               }
             ]
           ]
         }
       ],
-      "finalRanking": [],
-      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 14:20"
+      "finalRanking": [
+        [
+          1,
+          "Rapanà Pietro Mario",
+          "Virtus Scherma Salento"
+        ],
+        [
+          2,
+          "Giannuzzo Alessandro",
+          "Club Scherma Taranto"
+        ],
+        [
+          3,
+          "Basile Gioele",
+          "Club Scherma Lecce"
+        ],
+        [
+          3,
+          "Morello Gabriele",
+          "Virtus Scherma Salento"
+        ],
+        [
+          5,
+          "Decollanz Gabriele",
+          "Club Scherma Bari"
+        ],
+        [
+          6,
+          "Innamorato Nicola Oronzo",
+          "Virtus Scherma Salento"
+        ],
+        [
+          7,
+          "Rapanà Arturo Vito",
+          "Virtus Scherma Salento"
+        ],
+        [
+          8,
+          "Zonno Lorenzo",
+          "Club Scherma Taranto"
+        ],
+        [
+          9,
+          "Zonno Michele",
+          "Club Scherma Taranto"
+        ],
+        [
+          10,
+          "Soldano Carlo Giuseppe",
+          "Le Tre Armi Fencing Academy"
+        ],
+        [
+          11,
+          "Raethel Werner",
+          "FC Greifswald"
+        ],
+        [
+          12,
+          "Zanardi Lorenzo",
+          "Pentamodena"
+        ],
+        [
+          13,
+          "Gadaleta Anna",
+          "Club Scherma Bari"
+        ],
+        [
+          14,
+          "Cacciatore Libero",
+          "Club Scherma Lecce"
+        ],
+        [
+          15,
+          "D'Addario Samuel",
+          "Club Scherma Taranto"
+        ],
+        [
+          16,
+          "Baldassarre Federico",
+          "Le Tre Armi Fencing Academy"
+        ],
+        [
+          17,
+          "Valenti Tommaso",
+          "Accademia Italo-Cubana"
+        ],
+        [
+          18,
+          "Basile Anastasia",
+          "Club Scherma Lecce"
+        ],
+        [
+          19,
+          "Kvevlander Mirai",
+          "Umeå FK"
+        ],
+        [
+          20,
+          "Ricci Lucrezia",
+          "Club Scherma Lecce"
+        ],
+        [
+          21,
+          "Lupelli Flavio",
+          "Le Tre Armi Fencing Academy"
+        ],
+        [
+          22,
+          "Lupelli Simone Gaetano",
+          "Le Tre Armi Fencing Academy"
+        ],
+        [
+          23,
+          "Gramegna Gadiel",
+          "Accademia Italo-Cubana"
+        ]
+      ],
+      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 14:36",
+      "winner": "Vincitore: Rapanà Pietro Mario"
     }
   }
 }
