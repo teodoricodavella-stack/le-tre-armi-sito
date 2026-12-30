@@ -366,7 +366,7 @@
         [
           "Brutti Sebastiano",
           "Accademia Italo-Cubana",
-          "Presente"
+          "Assente"
         ],
         [
           "Cacciatore Libero",
@@ -488,74 +488,74 @@
             [
               "Zonno Michele",
               null,
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "D3",
+              "V5",
+              "V5",
+              "D3",
+              "V5",
+              "3/5",
+              6,
+              21
             ],
             [
               "Innamorato Nicola Oronzo",
-              "",
+              "V5",
               null,
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "V5",
+              "V5",
+              "V5",
+              "5/5",
+              11,
+              25
             ],
             [
               "Basile Anastasia",
-              "",
-              "",
+              "D2",
+              "D3",
               null,
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "D4",
+              "D3",
+              "V5",
+              "1/5",
+              -5,
+              17
             ],
             [
               "Cacciatore Libero",
-              "",
-              "",
-              "",
+              "D1",
+              "D3",
+              "V5",
               null,
-              "",
-              "",
-              "",
-              "",
-              ""
+              "D3",
+              "V5",
+              "2/5",
+              -2,
+              17
             ],
             [
               "Basile Gioele",
-              "",
-              "",
-              "",
-              "",
+              "V5",
+              "D4",
+              "V5",
+              "V5",
               null,
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "4/5",
+              7,
+              24
             ],
             [
               "Lupelli Simone Gaetano",
-              "",
-              "",
-              "",
-              "",
-              "",
+              "D2",
+              "D1",
+              "D2",
+              "D0",
+              "D3",
               null,
-              "",
-              "",
-              ""
+              "0/5",
+              -17,
+              8
             ]
           ]
         },
@@ -577,74 +577,74 @@
             [
               "Kvevlander Mirai",
               null,
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "D3",
+              "D2",
+              "D2",
+              "V5",
+              "D4",
+              "1/5",
+              -7,
+              16
             ],
             [
               "Morello Gabriele",
-              "",
+              "V5",
               null,
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "D4",
+              "D4",
+              "V5",
+              "3/5",
+              10,
+              23
             ],
             [
               "Zanardi Lorenzo",
-              "",
-              "",
+              "V5",
+              "D0",
               null,
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "D3",
+              "V5",
+              "3/5",
+              1,
+              18
             ],
             [
               "Raethel Werner",
-              "",
-              "",
-              "",
+              "V5",
+              "V5",
+              "D3",
               null,
-              "",
-              "",
-              "",
-              "",
-              ""
+              "D2",
+              "V5",
+              "3/5",
+              4,
+              20
             ],
             [
               "Rapanà Pietro Mario",
-              "",
-              "",
-              "",
-              "",
+              "D3",
+              "V5",
+              "V5",
+              "V5",
               null,
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "4/5",
+              8,
+              23
             ],
             [
               "Ricci Lucrezia",
-              "",
-              "",
-              "",
-              "",
-              "",
+              "V5",
+              "D0",
+              "D2",
+              "D0",
+              "D1",
               null,
-              "",
-              "",
-              ""
+              "1/5",
+              -16,
+              8
             ]
           ]
         },
@@ -666,74 +666,74 @@
             [
               "Valenti Tommaso",
               null,
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "D3",
+              "D2",
+              "V5",
+              "D4",
+              "D4",
+              "1/5",
+              -4,
+              18
             ],
             [
               "Decollanz Gabriele",
-              "",
+              "V5",
               null,
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "V5",
+              "V5",
+              "V2",
+              "5/5",
+              13,
+              22
             ],
             [
               "Zonno Lorenzo",
-              "",
-              "",
+              "V5",
+              "D3",
               null,
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "V5",
+              "V5",
+              "4/5",
+              9,
+              23
             ],
             [
               "Gramegna Gadiel",
-              "",
-              "",
-              "",
+              "D2",
+              "D0",
+              "D1",
               null,
-              "",
-              "",
-              "",
-              "",
-              ""
+              "D1",
+              "D1",
+              "0/5",
+              -20,
+              5
             ],
             [
               "D'Addario Samuel",
-              "",
-              "",
-              "",
-              "",
+              "V5",
+              "D2",
+              "D3",
+              "V5",
               null,
-              "",
-              "",
-              "",
-              ""
+              "D1",
+              "2/5",
+              -4,
+              16
             ],
             [
               "Soldano Carlo Giuseppe",
-              "",
-              "",
-              "",
-              "",
-              "",
+              "V5",
+              "D1",
+              "D3",
+              "V5",
+              "V5",
               null,
-              "",
-              "",
-              ""
+              "3/5",
+              6,
+              19
             ]
           ]
         },
@@ -755,38 +755,38 @@
             [
               "Giannuzzo Alessandro",
               null,
+              "V5",
+              "V5",
               "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "D4",
+              "3/4",
+              7,
+              19
             ],
             [
               "Lupelli Flavio",
-              "",
+              "D3",
               null,
+              "D4",
               "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "D1",
+              "D2",
+              "0/4",
+              -10,
+              10
             ],
             [
               "Gadaleta Anna",
-              "",
-              "",
+              "D2",
+              "V5",
               null,
               "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "D4",
+              "2/4",
+              -1,
+              16
             ],
             [
               "Brutti Sebastiano",
@@ -802,35 +802,540 @@
             ],
             [
               "Baldassarre Federico",
-              "",
-              "",
-              "",
+              "D2",
+              "V5",
+              "D3",
               "",
               null,
-              "",
-              "",
-              "",
-              ""
+              "D0",
+              "1/4",
+              -6,
+              10
             ],
             [
               "Rapanà Arturo Vito",
+              "V5",
+              "V5",
+              "V5",
               "",
-              "",
-              "",
-              "",
-              "",
+              "V5",
               null,
-              "",
-              "",
-              ""
+              "4/4",
+              10,
+              20
             ]
           ]
         }
       ],
-      "poolRanking": [],
-      "bracket": [],
+      "poolRanking": [
+        [
+          1,
+          "Decollanz Gabriele",
+          "5/5",
+          13,
+          22
+        ],
+        [
+          2,
+          "Innamorato Nicola Oronzo",
+          "5/5",
+          11,
+          25
+        ],
+        [
+          3,
+          "Rapanà Arturo Vito",
+          "4/4",
+          10,
+          20
+        ],
+        [
+          4,
+          "Zonno Lorenzo",
+          "4/5",
+          9,
+          23
+        ],
+        [
+          5,
+          "Rapanà Pietro Mario",
+          "4/5",
+          8,
+          23
+        ],
+        [
+          6,
+          "Basile Gioele",
+          "4/5",
+          7,
+          24
+        ],
+        [
+          7,
+          "Giannuzzo Alessandro",
+          "3/4",
+          7,
+          19
+        ],
+        [
+          8,
+          "Morello Gabriele",
+          "3/5",
+          10,
+          23
+        ],
+        [
+          9,
+          "Zonno Michele",
+          "3/5",
+          6,
+          21
+        ],
+        [
+          10,
+          "Soldano Carlo Giuseppe",
+          "3/5",
+          6,
+          19
+        ],
+        [
+          11,
+          "Raethel Werner",
+          "3/5",
+          4,
+          20
+        ],
+        [
+          12,
+          "Zanardi Lorenzo",
+          "3/5",
+          1,
+          18
+        ],
+        [
+          13,
+          "Gadaleta Anna",
+          "2/4",
+          -1,
+          16
+        ],
+        [
+          14,
+          "Cacciatore Libero",
+          "2/5",
+          -2,
+          17
+        ],
+        [
+          15,
+          "D'Addario Samuel",
+          "2/5",
+          -4,
+          16
+        ],
+        [
+          16,
+          "Baldassarre Federico",
+          "1/4",
+          -6,
+          10
+        ],
+        [
+          17,
+          "Valenti Tommaso",
+          "1/5",
+          -4,
+          18
+        ],
+        [
+          18,
+          "Basile Anastasia",
+          "1/5",
+          -5,
+          17
+        ],
+        [
+          19,
+          "Kvevlander Mirai",
+          "1/5",
+          -7,
+          16
+        ],
+        [
+          20,
+          "Ricci Lucrezia",
+          "1/5",
+          -16,
+          8
+        ],
+        [
+          21,
+          "Lupelli Flavio",
+          "0/4",
+          -10,
+          10
+        ],
+        [
+          22,
+          "Lupelli Simone Gaetano",
+          "0/5",
+          -17,
+          8
+        ],
+        [
+          23,
+          "Gramegna Gadiel",
+          "0/5",
+          -20,
+          5
+        ],
+        [
+          24,
+          "Brutti Sebastiano",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "bracket": [
+        {
+          "title": "Sedicesimi di finale",
+          "matches": [
+            [
+              {
+                "name": "Decollanz Gabriele",
+                "result": "Esente"
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Valenti Tommaso",
+                "result": ""
+              },
+              {
+                "name": "Baldassarre Federico",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Zonno Michele",
+                "result": "Esente"
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Morello Gabriele",
+                "result": "Esente"
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Rapanà Pietro Mario",
+                "result": "Esente"
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Lupelli Flavio",
+                "result": ""
+              },
+              {
+                "name": "Zanardi Lorenzo",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Gadaleta Anna",
+                "result": ""
+              },
+              {
+                "name": "Ricci Lucrezia",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Zonno Lorenzo",
+                "result": "Esente"
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Rapanà Arturo Vito",
+                "result": "Esente"
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Kvevlander Mirai",
+                "result": ""
+              },
+              {
+                "name": "Cacciatore Libero",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Raethel Werner",
+                "result": ""
+              },
+              {
+                "name": "Lupelli Simone Gaetano",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Basile Gioele",
+                "result": "Esente"
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Giannuzzo Alessandro",
+                "result": "Esente"
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Gramegna Gadiel",
+                "result": ""
+              },
+              {
+                "name": "Soldano Carlo Giuseppe",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "D'Addario Samuel",
+                "result": ""
+              },
+              {
+                "name": "Basile Anastasia",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Innamorato Nicola Oronzo",
+                "result": "Esente"
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Ottavi di finale",
+          "matches": [
+            [
+              {
+                "name": "Decollanz Gabriele",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Zonno Michele",
+                "result": ""
+              },
+              {
+                "name": "Morello Gabriele",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Rapanà Pietro Mario",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Zonno Lorenzo",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Rapanà Arturo Vito",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Basile Gioele",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Giannuzzo Alessandro",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Innamorato Nicola Oronzo",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Quarti di finale",
+          "matches": [
+            [
+              {
+                "name": "Da definire",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Da definire",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Da definire",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Da definire",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Semifinali",
+          "matches": [
+            [
+              {
+                "name": "Da definire",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Da definire",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Finale",
+          "matches": [
+            [
+              {
+                "name": "Da definire",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ]
+          ]
+        }
+      ],
       "finalRanking": [],
-      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 10:55"
+      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 12:10"
     }
   }
 }
