@@ -5,6 +5,48 @@
 *{box-sizing:border-box}body{margin:0;color:#13374a;background:linear-gradient(145deg,#daf0ff,#f7fbff 65%);font:16px/1.5 system-ui,sans-serif;min-height:100vh}header{background:#063b54;padding:1rem;color:#fff}header a{color:inherit;text-decoration:none}.wrap,main{max-width:65rem;margin:auto}main{padding:1.3rem 1rem 2rem}h1{line-height:1.08;font-size:clamp(2rem,6vw,3.3rem);margin:.35rem 0}p{margin:.45rem 0}a:focus-visible,button:focus-visible{outline:3px solid #d48910;outline-offset:3px}.layout{margin-top:1.15rem;display:grid;grid-template-columns:14rem minmax(0,1fr);gap:1rem}.phases,.card{border:1px solid #b9d9ed;border-radius:.75rem;background:#fff;padding:.7rem}.phases{align-self:start;display:grid;gap:.3rem}.cats{display:flex;flex-wrap:wrap;gap:.5rem}.cats button,.phases button{border:1px solid #a9c7de;border-radius:.45rem;min-height:44px;background:white;color:#134a70;padding:.45rem .7rem;font:inherit;font-weight:650;cursor:pointer}.phases button{text-align:left}button[aria-pressed=true]{background:#134a70;color:white}h2{font-size:1.3rem;margin:.75rem 0 .4rem}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{border:1px solid #d5e6f5;padding:.4rem;text-align:center}th{background:#e5f3ff}th:first-child{text-align:left}td.diag{background:#cbdff3;border-color:#acc8e4}.bracket{display:flex;gap:1rem;overflow-x:auto}.round{min-width:12rem;flex:1}.match{border:1px solid #b9d9ed;border-radius:.4rem;margin:.5rem 0;padding:.4rem}.match div{display:flex;justify-content:space-between;gap:.4rem}.gold{background:#ffe5a0;border:1px solid #c6912f;text-align:center;font-weight:750;border-radius:.4rem;padding:.4rem}.muted{color:#3c5a6e}.caps{font-size:.82rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
 @media(max-width:640px){.layout{grid-template-columns:minmax(0,1fr)}.phases{grid-template-columns:repeat(2,minmax(0,1fr))}.phases button{text-align:center;font-size:.88rem}}
 .event-banner{display:block;width:100%;height:auto;margin:1rem 0;border-radius:.75rem;border:1px solid #b9d9ed}
+/* Responsive mobile layout: contained score grids, readable row headers. */
+.layout>section,#view,.card,.table-wrap,.bracket{min-width:0;max-width:100%}
+.table-wrap{overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.table-wrap:focus-visible{outline:2px solid #134a70;outline-offset:2px}
+tbody th{font-weight:600;text-align:left;overflow-wrap:anywhere}
+.match div span{min-width:0;overflow-wrap:anywhere}.match div b{flex-shrink:0}
+.scroll-hint{display:none}
+@media(max-width:640px){
+ body{font-size:15px}header{padding:.75rem .85rem}
+ main{padding:.85rem .55rem 1.5rem}
+ h1{font-size:1.9rem;margin:.25rem 0}h2{font-size:1.15rem;margin:.35rem 0}
+ .layout{display:flex;flex-direction:column;gap:.55rem;margin-top:.7rem}
+ .layout>section{display:contents}
+ .cats{order:-2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem}
+ .cats button{width:100%;padding:.4rem;font-size:.95rem}
+ .phases{order:-1;align-self:stretch;grid-template-columns:repeat(2,minmax(0,1fr));padding:.35rem;gap:.3rem}
+ .phases button{padding:.35rem .25rem;font-size:.82rem;line-height:1.2}
+ .phases button:last-child{grid-column:1/-1}
+ #view .card{padding:.4rem;border-radius:.55rem}
+ #view h3{margin:.5rem .15rem .3rem;font-size:1rem}
+ table{font-size:.77rem;line-height:1.25}
+ th,td{padding:.32rem .25rem}
+ #view[data-phase=entries] table,#view[data-phase=poolRanking] table,#view[data-phase=finalRanking] table{table-layout:fixed;width:100%}
+ #view[data-phase=entries] th:first-child{width:38%}
+ #view[data-phase=entries] th:last-child{width:24%}
+ #view[data-phase=poolRanking] thead th:first-child,#view[data-phase=finalRanking] thead th:first-child{width:12%}
+ #view[data-phase=poolRanking] thead th:nth-child(2){width:38%}
+ #view[data-phase=finalRanking] thead th:nth-child(2){width:44%}
+ #view[data-phase=entries] td,#view[data-phase=poolRanking] td,#view[data-phase=finalRanking] td{overflow-wrap:anywhere}
+ #view[data-phase=pools] table{width:100%;border-collapse:separate;border-spacing:0;font-size:.77rem}
+ #view[data-phase=pools] th,#view[data-phase=pools] td{min-width:1.75rem;padding:.38rem .2rem;white-space:nowrap;border-width:0 1px 1px 0}
+ #view[data-phase=pools] tr>*:first-child{min-width:6.25rem;width:6.25rem;max-width:6.25rem;white-space:normal;position:sticky;left:0;z-index:1;background:#f2f8ff;border-left:1px solid #d5e6f5;box-shadow:2px 0 2px #13374a1a}
+ #view[data-phase=pools] thead th{border-top:1px solid #d5e6f5}
+ #view[data-phase=pools] thead th:first-child{background:#e5f3ff;z-index:2}
+ .scroll-hint{display:block;color:#3c5a6e;font-size:.72rem;margin:.25rem .15rem .4rem}
+ .bracket{display:grid;grid-template-columns:minmax(0,1fr);gap:.65rem;overflow:visible}
+ .round{min-width:0;background:#f2f8ff;border-radius:.45rem;padding:.45rem}
+ .match{background:white;margin:.4rem 0}
+ .match div{padding:.2rem 0}
+ #state{font-size:.78rem}
+}
+
 </style></head>
 <body><header><div class="wrap"><a href="./#eventi">← Le Tre Armi Fencing Academy</a></div></header>
 <main><p class="caps">Christmas Event · 3ª edizione</p><h1>Segui la gara</h1><p>Mercoledì 30 dicembre 2026 · Via Zara 22, Trani</p>
@@ -22,33 +64,37 @@ let category='U14',phase='entries',published={},lastError=false;
 for(const [id,title] of Object.entries(categories)){const b=add(qs('.cats'),'button',title);b.dataset.category=id;b.type='button';b.onclick=()=>{category=id;render();};}
 for(const [id,title] of Object.entries(phases)){const b=add(qs('.phases'),'button',title);b.dataset.phase=id;b.type='button';b.onclick=()=>{phase=id;render();};}
 function table(host,labels,records){
- const t=add(add(host,'div',undefined,'table-wrap'),'table');
+ const scroller=add(host,'div',undefined,'table-wrap');
+ scroller.tabIndex=0;scroller.setAttribute('role','region');scroller.setAttribute('aria-label','Tabella risultati, scorribile orizzontalmente');
+ const t=add(scroller,'table');
  const hr=add(add(t,'thead'),'tr');for(const heading of labels)add(hr,'th',heading).scope='col';
  const body=add(t,'tbody');for(const row of records){const tr=add(body,'tr');arr(row).slice(0,labels.length).forEach((value,i)=>{const diag=value===null;const c=add(tr,i===0?'th':'td',val(value),diag?'diag':undefined);if(i===0)c.scope='row';if(diag)c.setAttribute('aria-label','Non applicabile');});}
 }
-function render(){
+function render(preserveScroll=false){
+ const offsets=preserveScroll?Array.from(document.querySelectorAll('.table-wrap,.bracket'),e=>e.scrollLeft):[];
  for(const b of qs('.cats').children)b.setAttribute('aria-pressed',String(b.dataset.category===category));
  for(const b of qs('.phases').children)b.setAttribute('aria-pressed',String(b.dataset.phase===phase));
  qs('#heading').textContent=phases[phase];
- const view=qs('#view');view.replaceChildren();
+ const view=qs('#view');view.dataset.phase=phase;view.replaceChildren();
  const data=published[category], items=arr(data?.[phase]);
  const card=add(view,'article',undefined,'card');
  if(!items.length){add(card,'p',waiting[phase]);}
  else if(phase==='entries')table(card,['Atleta','Società','Appello'],items);
  else if(phase==='poolRanking')table(card,['Pos.','Atleta','V/A','Diff.','Date'],items);
  else if(phase==='finalRanking')table(card,['Pos.','Atleta','Società'],items);
- else if(phase==='pools')for(const p of items){if(!p)continue;add(card,'h3',p.title);table(card,arr(p.columns),arr(p.rows));}
+ else if(phase==='pools'){add(card,'p','Scorri la tabella verso destra per vedere tutte le colonne. I nomi restano visibili.','scroll-hint');for(const p of items){if(!p)continue;add(card,'h3',p.title);table(card,arr(p.columns),arr(p.rows));}}
  else if(phase==='bracket'){
   const board=add(card,'div',undefined,'bracket');
   for(const round of items){if(!round)continue;const col=add(board,'div',undefined,'round');add(col,'h3',round.title);for(const match of arr(round.matches)){const box=add(col,'div',undefined,'match');for(const athlete of arr(match).slice(0,2)){if(!athlete)continue;const row=add(box,'div');add(row,'span',athlete.name||'Da definire');add(row,'b',athlete.result);}}}
   if(val(data?.winner))add(card,'p',data.winner,'gold');
  }
+ if(preserveScroll)document.querySelectorAll('.table-wrap,.bracket').forEach((el,i)=>{el.scrollLeft=offsets[i]||0;});
  qs('#state').textContent=lastError?'Aggiornamento non disponibile al momento.':val(data?.updatedLabel);
 }
 async function refresh(){try{
  const res=await fetch('./christmas-event-risultati.json',{cache:'no-store'});
  if(res.status===404){published={};lastError=false;}
  else{if(!res.ok)throw Error();const d=await res.json();if(!d||d.version!==1||typeof d.categories!=='object'||!d.categories)throw Error();published={U14:d.categories.U14,A:d.categories.A};lastError=false;}
- }catch{lastError=true;}render();}
+ }catch{lastError=true;}render(true);}
 render();refresh();setInterval(()=>{if(!document.hidden)refresh();},20000);
 </script></body></html>
