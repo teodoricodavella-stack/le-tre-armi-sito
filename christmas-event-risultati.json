@@ -156,10 +156,67 @@
           ]
         }
       ],
-      "poolRanking": [],
+      "poolRanking": [
+        [
+          1,
+          "Brutti Sebastiano",
+          "",
+          "",
+          ""
+        ],
+        [
+          2,
+          "Pozzato Davide",
+          "",
+          "",
+          ""
+        ],
+        [
+          3,
+          "Valente Tommaso",
+          "",
+          "",
+          ""
+        ],
+        [
+          3,
+          "Di Cuonzo Aurora",
+          "",
+          "",
+          ""
+        ],
+        [
+          5,
+          "Gramegna Gadiel",
+          "",
+          "",
+          ""
+        ],
+        [
+          6,
+          "Giusto Raffaella",
+          "",
+          "",
+          ""
+        ],
+        [
+          7,
+          "Zonno Nicolò",
+          "",
+          "",
+          ""
+        ],
+        [
+          8,
+          "Di Natale Domenico",
+          "",
+          "",
+          ""
+        ]
+      ],
       "bracket": [],
       "finalRanking": [],
-      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 08:51"
+      "updatedLabel": "Classifica dopo i gironi · aggiornata 30/12/2026 09:39"
     },
     "A": {
       "entries": [
