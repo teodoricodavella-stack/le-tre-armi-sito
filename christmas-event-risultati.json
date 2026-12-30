@@ -1054,21 +1054,21 @@
             [
               {
                 "name": "Lupelli Flavio",
-                "result": ""
+                "result": "D8"
               },
               {
                 "name": "Zanardi Lorenzo",
-                "result": ""
+                "result": "V15"
               }
             ],
             [
               {
                 "name": "Gadaleta Anna",
-                "result": ""
+                "result": "V15"
               },
               {
                 "name": "Ricci Lucrezia",
-                "result": ""
+                "result": "D6"
               }
             ],
             [
@@ -1094,21 +1094,21 @@
             [
               {
                 "name": "Kvevlander Mirai",
-                "result": ""
+                "result": "D13"
               },
               {
                 "name": "Cacciatore Libero",
-                "result": ""
+                "result": "V14"
               }
             ],
             [
               {
                 "name": "Raethel Werner",
-                "result": ""
+                "result": "V15"
               },
               {
                 "name": "Lupelli Simone Gaetano",
-                "result": ""
+                "result": "D6"
               }
             ],
             [
@@ -1144,11 +1144,11 @@
             [
               {
                 "name": "D'Addario Samuel",
-                "result": ""
+                "result": "V15"
               },
               {
                 "name": "Basile Anastasia",
-                "result": ""
+                "result": "D13"
               }
             ],
             [
@@ -1169,11 +1169,11 @@
             [
               {
                 "name": "Decollanz Gabriele",
-                "result": ""
+                "result": "V15"
               },
               {
                 "name": "Baldassarre Federico",
-                "result": ""
+                "result": "D7"
               }
             ],
             [
@@ -1192,17 +1192,17 @@
                 "result": ""
               },
               {
-                "name": "Da definire",
+                "name": "Zanardi Lorenzo",
                 "result": ""
               }
             ],
             [
               {
-                "name": "Zonno Lorenzo",
+                "name": "Gadaleta Anna",
                 "result": ""
               },
               {
-                "name": "Da definire",
+                "name": "Zonno Lorenzo",
                 "result": ""
               }
             ],
@@ -1212,37 +1212,37 @@
                 "result": ""
               },
               {
-                "name": "Da definire",
+                "name": "Cacciatore Libero",
                 "result": ""
               }
             ],
             [
               {
-                "name": "Basile Gioele",
+                "name": "Raethel Werner",
                 "result": ""
               },
               {
-                "name": "Da definire",
+                "name": "Basile Gioele",
                 "result": ""
               }
             ],
             [
               {
                 "name": "Giannuzzo Alessandro",
-                "result": ""
+                "result": "V15"
               },
               {
                 "name": "Soldano Carlo Giuseppe",
-                "result": ""
+                "result": "D9"
               }
             ],
             [
               {
-                "name": "Innamorato Nicola Oronzo",
+                "name": "D'Addario Samuel",
                 "result": ""
               },
               {
-                "name": "Da definire",
+                "name": "Innamorato Nicola Oronzo",
                 "result": ""
               }
             ]
@@ -1253,7 +1253,7 @@
           "matches": [
             [
               {
-                "name": "Da definire",
+                "name": "Decollanz Gabriele",
                 "result": ""
               },
               {
@@ -1283,7 +1283,7 @@
             ],
             [
               {
-                "name": "Da definire",
+                "name": "Giannuzzo Alessandro",
                 "result": ""
               },
               {
@@ -1335,7 +1335,7 @@
         }
       ],
       "finalRanking": [],
-      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 12:18"
+      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 13:21"
     }
   }
 }
