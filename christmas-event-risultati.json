@@ -221,41 +221,41 @@
             [
               {
                 "name": "Brutti Sebastiano",
-                "result": ""
+                "result": "V15"
               },
               {
                 "name": "Di Natale Domenico",
-                "result": ""
+                "result": "D3"
               }
             ],
             [
               {
                 "name": "Gramegna Gadiel",
-                "result": ""
+                "result": "V15"
               },
               {
                 "name": "Di Cuonzo Aurora",
-                "result": ""
+                "result": "D14"
               }
             ],
             [
               {
                 "name": "Valente Tommaso",
-                "result": ""
+                "result": "V15"
               },
               {
                 "name": "Giusto Raffaella",
-                "result": ""
+                "result": "D7"
               }
             ],
             [
               {
                 "name": "Zonno Nicolò",
-                "result": ""
+                "result": "D12"
               },
               {
                 "name": "Pozzato Davide",
-                "result": ""
+                "result": "V15"
               }
             ]
           ]
@@ -265,21 +265,21 @@
           "matches": [
             [
               {
-                "name": "Da definire",
+                "name": "Brutti Sebastiano",
                 "result": ""
               },
               {
-                "name": "Da definire",
+                "name": "Gramegna Gadiel",
                 "result": ""
               }
             ],
             [
               {
-                "name": "Da definire",
+                "name": "Valente Tommaso",
                 "result": ""
               },
               {
-                "name": "Da definire",
+                "name": "Pozzato Davide",
                 "result": ""
               }
             ]
@@ -302,7 +302,7 @@
         }
       ],
       "finalRanking": [],
-      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 09:40"
+      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 10:00"
     },
     "A": {
       "entries": [
