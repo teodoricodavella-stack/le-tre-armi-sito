@@ -291,18 +291,60 @@
             [
               {
                 "name": "Brutti Sebastiano",
-                "result": ""
+                "result": "V15"
               },
               {
                 "name": "Valente Tommaso",
-                "result": ""
+                "result": "D13"
               }
             ]
           ]
         }
       ],
-      "finalRanking": [],
-      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 10:15"
+      "finalRanking": [
+        [
+          1,
+          "Brutti Sebastiano",
+          "Accademia Italo-Cubana"
+        ],
+        [
+          2,
+          "Valente Tommaso",
+          "Accademia Italo-Cubana"
+        ],
+        [
+          3,
+          "Gramegna Gadiel",
+          "Accademia Italo-Cubana"
+        ],
+        [
+          3,
+          "Pozzato Davide",
+          "Accademia Italo-Cubana"
+        ],
+        [
+          5,
+          "Di Cuonzo Aurora",
+          "Le Tre Armi Fencing Academy"
+        ],
+        [
+          6,
+          "Giusto Raffaella",
+          "Le Tre Armi Fencing Academy"
+        ],
+        [
+          7,
+          "Zonno Nicolò",
+          "Club Scherma Taranto"
+        ],
+        [
+          8,
+          "Di Natale Domenico",
+          "Le Tre Armi Fencing Academy"
+        ]
+      ],
+      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 10:32",
+      "winner": "Vincitore: Brutti Sebastiano"
     },
     "A": {
       "entries": [
