@@ -6,49 +6,160 @@
         [
           "Brutti Sebastiano",
           "Accademia Italo-Cubana",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Di Cuonzo Aurora",
           "Le Tre Armi Fencing Academy",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Di Natale Domenico",
           "Le Tre Armi Fencing Academy",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Giusto Raffaella",
           "Le Tre Armi Fencing Academy",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Gramegna Gadiel",
           "Accademia Italo-Cubana",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Pozzato Davide",
           "Accademia Italo-Cubana",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Valente Tommaso",
           "Accademia Italo-Cubana",
-          "Da confermare"
+          "Presente"
         ],
         [
           "Zonno Nicolò",
           "Club Scherma Taranto",
-          "Da confermare"
+          "Presente"
         ]
       ],
-      "pools": [],
+      "pools": [
+        {
+          "title": "Girone 1",
+          "columns": [
+            "Atleta",
+            "1",
+            "2",
+            "3",
+            "4",
+            "V/A",
+            "Diff.",
+            "Date"
+          ],
+          "rows": [
+            [
+              "Di Cuonzo Aurora",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Pozzato Davide",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Giusto Raffaella",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Gramegna Gadiel",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "title": "Girone 2",
+          "columns": [
+            "Atleta",
+            "1",
+            "2",
+            "3",
+            "4",
+            "V/A",
+            "Diff.",
+            "Date"
+          ],
+          "rows": [
+            [
+              "Zonno Nicolò",
+              null,
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Valente Tommaso",
+              "",
+              null,
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Brutti Sebastiano",
+              "",
+              "",
+              null,
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Di Natale Domenico",
+              "",
+              "",
+              "",
+              null,
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
       "poolRanking": [],
       "bracket": [],
       "finalRanking": [],
-      "updatedLabel": "Preiscritti · appello da confermare · aggiornato 28/12/2026"
+      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 08:51"
     },
     "A": {
       "entries": [
