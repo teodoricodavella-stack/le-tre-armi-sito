@@ -61,42 +61,42 @@
             [
               "Di Cuonzo Aurora",
               null,
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "D3",
+              "V5",
+              "D3",
+              "1/3",
+              -1,
+              11
             ],
             [
               "Pozzato Davide",
-              "",
+              "V5",
               null,
-              "",
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "V5",
+              "3/3",
+              8,
+              15
             ],
             [
               "Giusto Raffaella",
-              "",
-              "",
+              "D2",
+              "D1",
               null,
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "1/3",
+              -5,
+              8
             ],
             [
               "Gramegna Gadiel",
-              "",
-              "",
-              "",
+              "V5",
+              "D3",
+              "D3",
               null,
-              "",
-              "",
-              ""
+              "1/3",
+              -2,
+              11
             ]
           ]
         },
@@ -116,42 +116,42 @@
             [
               "Zonno Nicolò",
               null,
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
+              "D0",
+              "D0",
+              "V1",
+              "1/3",
+              -9,
+              1
             ],
             [
               "Valente Tommaso",
-              "",
+              "V5",
               null,
-              "",
-              "",
-              "",
-              "",
-              ""
+              "D4",
+              "V5",
+              "2/3",
+              9,
+              14
             ],
             [
               "Brutti Sebastiano",
-              "",
-              "",
+              "V5",
+              "V5",
               null,
-              "",
-              "",
-              "",
-              ""
+              "V5",
+              "3/3",
+              11,
+              15
             ],
             [
               "Di Natale Domenico",
-              "",
-              "",
-              "",
+              "D0",
+              "D0",
+              "D0",
               null,
-              "",
-              "",
-              ""
+              "0/3",
+              -11,
+              0
             ]
           ]
         }
@@ -160,63 +160,149 @@
         [
           1,
           "Brutti Sebastiano",
-          "",
-          "",
-          ""
+          "3/3",
+          11,
+          15
         ],
         [
           2,
           "Pozzato Davide",
-          "",
-          "",
-          ""
+          "3/3",
+          8,
+          15
         ],
         [
           3,
           "Valente Tommaso",
-          "",
-          "",
-          ""
+          "2/3",
+          9,
+          14
         ],
         [
-          3,
+          4,
           "Di Cuonzo Aurora",
-          "",
-          "",
-          ""
+          "1/3",
+          -1,
+          11
         ],
         [
           5,
           "Gramegna Gadiel",
-          "",
-          "",
-          ""
+          "1/3",
+          -2,
+          11
         ],
         [
           6,
           "Giusto Raffaella",
-          "",
-          "",
-          ""
+          "1/3",
+          -5,
+          8
         ],
         [
           7,
           "Zonno Nicolò",
-          "",
-          "",
-          ""
+          "1/3",
+          -9,
+          1
         ],
         [
           8,
           "Di Natale Domenico",
-          "",
-          "",
-          ""
+          "0/3",
+          -11,
+          0
         ]
       ],
-      "bracket": [],
+      "bracket": [
+        {
+          "title": "Quarti di finale",
+          "matches": [
+            [
+              {
+                "name": "Brutti Sebastiano",
+                "result": ""
+              },
+              {
+                "name": "Di Natale Domenico",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Gramegna Gadiel",
+                "result": ""
+              },
+              {
+                "name": "Di Cuonzo Aurora",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Valente Tommaso",
+                "result": ""
+              },
+              {
+                "name": "Giusto Raffaella",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Zonno Nicolò",
+                "result": ""
+              },
+              {
+                "name": "Pozzato Davide",
+                "result": ""
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Semifinali",
+          "matches": [
+            [
+              {
+                "name": "Da definire",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ],
+            [
+              {
+                "name": "Da definire",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Finale",
+          "matches": [
+            [
+              {
+                "name": "Da definire",
+                "result": ""
+              },
+              {
+                "name": "Da definire",
+                "result": ""
+              }
+            ]
+          ]
+        }
+      ],
       "finalRanking": [],
-      "updatedLabel": "Classifica dopo i gironi · aggiornata 30/12/2026 09:39"
+      "updatedLabel": "Appello / risultati · aggiornato 30/12/2026 09:40"
     },
     "A": {
       "entries": [
