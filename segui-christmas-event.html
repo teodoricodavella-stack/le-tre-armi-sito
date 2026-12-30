@@ -6,7 +6,7 @@
 @media(max-width:640px){.layout{grid-template-columns:minmax(0,1fr)}.phases{grid-template-columns:repeat(2,minmax(0,1fr))}.phases button{text-align:center;font-size:.88rem}}
 .event-banner{display:block;width:100%;height:auto;margin:1rem 0;border-radius:.75rem;border:1px solid #b9d9ed}
 /* Responsive mobile layout: contained score grids, readable row headers. */
-.layout>section,#view,.card,.table-wrap,.bracket{min-width:0;max-width:100%}
+.layout>section,#view,.card,.table-wrap,.pairings-scroll{min-width:0;max-width:100%}
 .table-wrap{overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
 .table-wrap:focus-visible{outline:2px solid #134a70;outline-offset:2px}
 tbody th{font-weight:600;text-align:left;overflow-wrap:anywhere}
@@ -47,6 +47,37 @@ tbody th{font-weight:600;text-align:left;overflow-wrap:anywhere}
  #state{font-size:.78rem}
 }
 
+.pairings-scroll{max-width:100%;min-width:0;overflow:auto;padding:.1rem .15rem .65rem}
+.pairings-board{display:grid;grid-template-columns:repeat(var(--rounds),minmax(9.7rem,1fr));gap:1.55rem;min-width:calc(var(--rounds) * 11.25rem - 1.55rem);padding:.15rem .25rem}
+.pairing-round{min-width:0;display:grid;grid-template-rows:2.7rem minmax(0,1fr)}
+.pairing-round h3{margin:0;color:#134a7e;font-size:1rem}
+.pairing-matches{margin:0;padding:0;list-style:none;display:grid;grid-template-rows:repeat(var(--matches),1fr);min-height:var(--height);align-items:center}
+.pairing-match{position:relative;background:#fff;border:1px solid #a9c8e3;border-radius:.6rem;line-height:1.15;box-shadow:0 2px 6px #163c6514}
+.pairing-match span{display:flex;align-items:center;min-height:2.3rem;padding:.3rem .44rem;font-size:.81rem;font-weight:650;overflow-wrap:anywhere}
+.pairing-match span+span{border-top:1px solid #d6e5f4}
+.pairing-match .unknown{font-weight:500;color:#536c85;background:#f3f8fd}
+.pairing-match .bye{font-size:.77rem;color:#315877;background:#e8f4ff}
+.pairing-round:not(:last-child) .pairing-match:after{content:"";position:absolute;left:100%;top:50%;width:.8rem;border-top:1px solid #779fc7}
+.pairing-round:not(:first-child) .pairing-match:before{content:"";position:absolute;right:100%;top:50%;width:.78rem;border-top:1px solid #779fc7}
+.pairing-round:not(:last-child) .pairing-match:nth-child(odd) .bridge,.pairing-round:not(:last-child) .pairing-match:nth-child(even) .bridge{position:absolute;left:calc(100% + .8rem);min-height:0;padding:0;border-left:1px solid #779fc7;pointer-events:none}
+.pairing-round:not(:last-child) .pairing-match:nth-child(odd) .bridge{top:50%;height:var(--bridge)}
+.pairing-round:not(:last-child) .pairing-match:nth-child(even) .bridge{bottom:50%;height:var(--bridge)}
+.pairing-round .pairing-match span.bridge{border-top:none}
+@media(max-width:650px){.pairings-scroll:focus-visible{outline:2px solid #134a7e}.pairings-board{padding-bottom:.3rem}}
+
+.pairing-match b.hit{margin-left:auto;min-width:1.55rem;padding:.19rem .2rem;text-align:center;border-radius:.3rem;background:#edf4fb;color:#20496c;font-variant-numeric:tabular-nums}
+.pairing-match b.win{background:#dff4e8;color:#185c39}
+.pairing-match small{padding:0 .2rem;color:#184f7f}
+.pairing-match span:has(.hit){gap:.25rem}
+
+.round-final .pairing-match{display:grid;grid-template-rows:repeat(2,minmax(2.4rem,1fr));align-self:center}
+.round-final .pairing-match .finalist{display:flex;align-items:center;min-height:0;padding:.38rem .48rem;gap:.32rem}
+.round-final .pairing-match .hit{flex:none}
+.round-semis .pairing-matches{position:relative}
+.round-semis .pairing-champion{position:absolute;inset-inline:0;top:50%;transform:translateY(-50%);box-sizing:border-box;padding:.48rem .35rem;z-index:1;text-align:center;border:1px solid #c6912f;border-radius:.6rem;background:linear-gradient(135deg,#fff1bb,#eec460);color:#4b3209;font-weight:850;font-size:.81rem;line-height:1.2;overflow-wrap:anywhere;box-shadow:0 2px 6px #86611528}
+
+
+main:has(.pairings-board){max-width:96rem}.pairing-match .hit{flex-shrink:0}.pairing-match span{min-width:0}.pairing-matches{grid-template-rows:repeat(var(--matches),minmax(0,1fr));height:var(--height)}.pairing-match .bridge{width:0}.pairing-match{margin:0}.pairings-scroll:focus-visible{outline:2px solid #134a7e}.pairings-scroll{overscroll-behavior-x:contain}.pairings-board{--rounds:3}
 </style></head>
 <body><header><div class="wrap"><a href="./#eventi">← Le Tre Armi Fencing Academy</a></div></header>
 <main><p class="caps">Christmas Event · 3ª edizione</p><h1>Segui la gara</h1><p>Mercoledì 30 dicembre 2026 · Via Zara 22, Trani</p>
@@ -70,8 +101,38 @@ function table(host,labels,records){
  const hr=add(add(t,'thead'),'tr');for(const heading of labels)add(hr,'th',heading).scope='col';
  const body=add(t,'tbody');for(const row of records){const tr=add(body,'tr');arr(row).slice(0,labels.length).forEach((value,i)=>{const diag=value===null;const c=add(tr,i===0?'th':'td',val(value),diag?'diag':undefined);if(i===0)c.scope='row';if(diag)c.setAttribute('aria-label','Non applicabile');});}
 }
+function drawBracket(card,items,winner){
+ add(card,'p','Scorri orizzontalmente per seguire tutti i turni fino alla finale.','muted');
+ const scroller=add(card,'div',undefined,'pairings-scroll');scroller.tabIndex=0;
+ scroller.setAttribute('role','region');scroller.setAttribute('aria-label','Tabellone eliminazioni dirette');
+ const board=add(scroller,'div',undefined,'pairings-board');
+ const rounds=items.filter(r=>r&&arr(r.matches).length);
+ if(!rounds.length)return;
+ board.style.setProperty('--rounds',rounds.length);
+ const maxMatches=Math.max(...rounds.map(r=>r.matches.length));
+ rounds.forEach((r,i)=>{
+  const isFinal=Number(r.size)===2||r.title==='Finale', isSemis=Number(r.size)===4||r.title==='Semifinali';
+  const col=add(board,'section',undefined,'pairing-round'+(isSemis?' round-semis':isFinal?' round-final':''));
+  add(col,'h3',r.title);
+  const list=add(col,'ol',undefined,'pairing-matches');
+  list.style.setProperty('--matches',r.matches.length);
+  list.style.setProperty('--height',Math.max(10,maxMatches*6.4)+'rem');
+  list.style.setProperty('--bridge',Math.max(10,maxMatches*6.4)/(r.matches.length*2)+'rem');
+  for(const pair of r.matches){
+   const match=add(list,'li',undefined,'pairing-match');
+   for(let k=0;k<2;k++){
+    const f=arr(pair)[k],name=val(f?.name),pending=!name||name==='Da definire'||name==='In attesa';
+    const slot=add(match,'span',pending?(isFinal?'Da definire':'In attesa'):name,(isFinal?'finalist ':'')+(pending?'unknown':''));
+    if(val(f?.result)){const hit=add(slot,'b',f.result,'hit'+(/^V(?:\d+)?$/.test(String(f.result))?' win':''));if(/^V(?:\d+)?$/.test(String(f.result)))hit.setAttribute('aria-label','Vittoria');}
+   }
+   if(i+1<rounds.length){const bridge=add(match,'span',undefined,'bridge');bridge.setAttribute('aria-hidden','true');}
+  }
+  if(isSemis&&val(winner))add(list,'li',winner,'pairing-champion');
+ });
+ if(!rounds.some(r=>r.title==='Semifinali')&&val(winner))add(card,'p',winner,'gold');
+}
 function render(preserveScroll=false){
- const offsets=preserveScroll?Array.from(document.querySelectorAll('.table-wrap,.bracket'),e=>e.scrollLeft):[];
+ const offsets=preserveScroll?Array.from(document.querySelectorAll('.table-wrap,.pairings-scroll'),e=>e.scrollLeft):[];
  for(const b of qs('.cats').children)b.setAttribute('aria-pressed',String(b.dataset.category===category));
  for(const b of qs('.phases').children)b.setAttribute('aria-pressed',String(b.dataset.phase===phase));
  qs('#heading').textContent=phases[phase];
@@ -83,12 +144,8 @@ function render(preserveScroll=false){
  else if(phase==='poolRanking')table(card,['Pos.','Atleta','V/A','Diff.','Date'],items);
  else if(phase==='finalRanking')table(card,['Pos.','Atleta','Società'],items);
  else if(phase==='pools'){add(card,'p','Scorri la tabella verso destra per vedere tutte le colonne. I nomi restano visibili.','scroll-hint');for(const p of items){if(!p)continue;add(card,'h3',p.title);table(card,arr(p.columns),arr(p.rows));}}
- else if(phase==='bracket'){
-  const board=add(card,'div',undefined,'bracket');
-  for(const round of items){if(!round)continue;const col=add(board,'div',undefined,'round');add(col,'h3',round.title);for(const match of arr(round.matches)){const box=add(col,'div',undefined,'match');for(const athlete of arr(match).slice(0,2)){if(!athlete)continue;const row=add(box,'div');add(row,'span',athlete.name||'Da definire');add(row,'b',athlete.result);}}}
-  if(val(data?.winner))add(card,'p',data.winner,'gold');
- }
- if(preserveScroll)document.querySelectorAll('.table-wrap,.bracket').forEach((el,i)=>{el.scrollLeft=offsets[i]||0;});
+ else if(phase==='bracket')drawBracket(card,items,data?.winner);
+ if(preserveScroll)document.querySelectorAll('.table-wrap,.pairings-scroll').forEach((el,i)=>{el.scrollLeft=offsets[i]||0;});
  qs('#state').textContent=lastError?'Aggiornamento non disponibile al momento.':val(data?.updatedLabel);
 }
 async function refresh(){try{
@@ -98,3 +155,4 @@ async function refresh(){try{
  }catch{lastError=true;}render(true);}
 render();refresh();setInterval(()=>{if(!document.hidden)refresh();},20000);
 </script></body></html>
+
